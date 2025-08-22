@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 15, "column": 0}, "map": {"version":3,"sources":["file:///home/hariom/code/copy-pasta/client/components/ui/navbar.tsx"],"sourcesContent":["export default function Navbar() {\n  return (\n    <nav className=\"border-b-2\">\n      <div className=\"container mx-auto px-4 py-3\">\n        <p className=\"font-semibold text-2xl\">Copy Pasta</p>\n\n      </div>\n    </nav>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YAAI,WAAU;sBACb,cAAA,8OAAC;gBAAE,WAAU;0BAAyB;;;;;;;;;;;;;;;;AAK9C","debugId":null}},
+    {"offset": {"line": 49, "column": 0}, "map": {"version":3,"sources":["file:///home/hariom/code/copy-pasta/client/app/page.tsx"],"sourcesContent":["import Navbar from \"@/components/ui/navbar\";\n\nexport default function Home() {\n  return (\n    <Navbar/>\n  )\n}"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,8OAAC,sIAAM;;;;;AAEX","debugId":null}}]
+}
