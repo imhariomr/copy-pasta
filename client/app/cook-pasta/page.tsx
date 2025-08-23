@@ -78,7 +78,7 @@ export default function ChatGrok() {
           )}
         </div>
 
-        <div className="flex gap-2 p-4 sticky bottom-0">
+        <div className="flex gap-2 p-4 sticky bottom-0 bg-black">
           <Input
             ref={inputRef}
             placeholder="Type your message..."
